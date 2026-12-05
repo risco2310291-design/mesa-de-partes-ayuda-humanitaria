@@ -60,3 +60,17 @@ En Colab, descargar los archivos antes de finalizar la sesión para conservarlos
 ## Alcance y privacidad
 
 Esta es la versión inicial del prototipo académico. La regla de prioridad es demostrativa y no sustituye los protocolos oficiales ni la evaluación de personal competente. Utilizar únicamente datos ficticios para las demostraciones y no publicar registros personales en el repositorio.
+
+
+## Gráficos estadísticos con Matplotlib
+
+El archivo `graficos.py` genera cuatro gráficos a partir de `datos_prueba.csv`: solicitudes por nivel de emergencia, solicitudes por tipo de recurso, personas damnificadas por solicitud y puntaje de prioridad por solicitud. **Los datos incluidos son simulados y solo sirven para pruebas académicas; no representan casos reales.**
+
+### Instalación y ejecución
+
+```bash
+python -m pip install matplotlib
+python graficos.py
+```
+
+Los gráficos PNG se guardan automáticamente en la carpeta `graficos/`. El script no modifica `mesa_partes.py` ni los archivos de registros reales del prototipo.
